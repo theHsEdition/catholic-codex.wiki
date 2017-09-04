@@ -1,4 +1,5 @@
-# A website that explains what it means to be Catholic for the modern age
+# The Catholic Codex
+#### A website that explains what it means to be Catholic for the modern age
 We should have email tidbits that help you understand certain aspects of the Catholic Faith
 This is not the Catechism or the bible. It is an easy to understand Codex for people who want to understand what the church teaches. We encourage you to read your bible and catechism in order to better understand the references for where this came from.
 
