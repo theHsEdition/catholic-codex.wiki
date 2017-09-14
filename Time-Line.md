@@ -1,4 +1,4 @@
-# Meeting 9/6/2017
+## Meeting 9/6/2017
 Next two weeks work on the "issues"/Content building - 30 min a day just add anything and look for outside sources, ask friends, coworkers, family, etc.. for what we can do for material
 
 >Maybe break-down who does what?
